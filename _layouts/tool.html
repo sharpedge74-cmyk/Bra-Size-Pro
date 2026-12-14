@@ -19,29 +19,6 @@ layout: default
 </script>
 
 <article class="tool-page-container">
-  <div class="desktop-tool-top-ad">
-    {% include ads/ad_slot.html slot="top_banner" %}
-  </div>
-  <div class="mobile-tool-top-ad">
-    <aside class="ad-container ad-slot-mobile_top_banner" aria-label="Advertisement">
-      <div class="ad-label">Advertisement</div>
-      <div class="ad-content-box">
-        <div class="ad-network-slot ad-network-320-50">
-          <script type="text/javascript">
-            atOptions = {
-              'key' : 'b2eecbb77859ad4e35df0af6795506f0',
-              'format' : 'iframe',
-              'height' : 50,
-              'width' : 320,
-              'params' : {}
-            };
-          </script>
-          <script type="text/javascript" src="https://www.highrevenueformat.com/b2eecbb77859ad4e35df0af6795506f0/invoke.js"></script>
-        </div>
-      </div>
-    </aside>
-  </div>
-
   <header class="tool-header">
     <div class="tool-meta-kicker">
       <span class="tool-category">Interactive Sizing Tool</span>
@@ -58,10 +35,6 @@ layout: default
     <div class="tool-main-stage">
       {{ content }}
     </div>
-
-    <aside class="tool-sidebar-slot">
-      {% include ads/ad_slot.html slot="sidebar" %}
-    </aside>
   </div>
 
   {% include components/faq.html %}
