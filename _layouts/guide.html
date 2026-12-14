@@ -4,8 +4,6 @@ layout: default
 {% include jsonld/article.html %}
 
 <article class="guide-page-container">
-  {% include ads/ad_slot.html slot="top_banner" %}
-
   <header class="guide-header">
     <div class="guide-meta-kicker">
       <span class="guide-tag">Bra Sizing Guide</span>
@@ -21,7 +19,6 @@ layout: default
   <div class="guide-body-layout">
     <div class="guide-content prose">
       {{ content }}
-      {% include ads/ad_slot.html slot="in_article" %}
     </div>
 
     <aside class="guide-sidebar">
@@ -33,7 +30,6 @@ layout: default
           <li><a href="/sister-size-calculator">Find Sister Sizes &rarr;</a></li>
           <li><a href="/bra-measurement-chart">Band & Cup Charts &rarr;</a></li>
         </ul>
-        {% include ads/ad_slot.html slot="sidebar" %}
       </div>
     </aside>
   </div>
