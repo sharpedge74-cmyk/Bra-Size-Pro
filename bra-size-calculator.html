@@ -22,23 +22,18 @@ related_guide:
   url: "/how-to-measure-bra-size-at-home"
 faq:
   - q: "How does this bra size calculator work?"
-    a: "It converts the snug underbust to inches, applies the site's documented band rounding rule, and uses the rounded difference between standing bust and snug underbust to select a cup label. The result is a starting point, not a fit guarantee."
+    a: "It uses your snug underbust to estimate the band, then compares that measurement with your standing bust to select a cup label. The steps are explained in the calculation section below."
   - q: "Why is my calculated size different from my usual size?"
-    a: "Sizing labels and garment fit can vary between manufacturers and styles. Compare the result with the current chart for the exact bra you are considering."
+    a: "Brands do not all use identical size charts, and different bra styles can fit differently. Check the chart for the brand and style you usually wear; you may need to try a nearby size as well."
   - q: "What is the difference between US and UK bra sizes?"
-    a: "Cup sequences are not identical across all sizing systems. This tool shows labels from its stored regional sequences; use a brand's own chart when shopping."
+    a: "US and UK labels use different cup-letter sequences, particularly as cup sizes increase. EU and AU labels also use their own conventions. Treat the equivalents here as a guide and confirm them against the brand's chart."
   - q: "Do the tight underbust and leaning bust measurements change the result?"
-    a: "No. In the current calculator, snug underbust and standing bust determine the displayed starting size. Tight underbust and leaning bust are optional references only."
+    a: "No. Only snug underbust and standing bust are used in the calculation. The tight and leaning measurements are optional notes and won't change the result."
 ---
 
 <section class="tool-intro" aria-labelledby="calculator-intro-heading">
-  <h2 id="calculator-intro-heading">Find a bra size starting point</h2>
-  <p>This calculator estimates a starting bra size from two measurements: snug underbust and standing bust. Choose inches or centimeters and a sizing system to see the site's calculated label and common regional equivalents. Measurements are a starting point, not a verdict; check the chart for the specific bra before buying.</p>
-</section>
-
-<section class="tool-intro" aria-labelledby="calculator-intro-heading">
-  <h2 id="calculator-intro-heading">Find a bra size starting point</h2>
-  <p>This calculator estimates a starting bra size from two measurements: snug underbust and standing bust. Choose inches or centimeters and a sizing system to see the site's calculated label and common regional equivalents. Measurements are a starting point, not a verdict; check the chart for the specific bra before buying.</p>
+  <h2 id="calculator-intro-heading">Find your starting bra size</h2>
+  <p>Enter your snug underbust and standing bust measurements to get a suggested size. You can work in inches or centimeters and choose US, UK, EU, or AU sizing. The calculator also shows the equivalent labels used by the other systems. Before choosing a bra, compare the result with the manufacturer's size chart and consider how the bra feels when you try it on.</p>
 </section>
 
 <div class="calculator-card">
@@ -146,42 +141,40 @@ faq:
 
 <section class="calculator-reference" aria-labelledby="calculation-reference-heading">
   <h2 id="calculation-reference-heading">How this starting point is calculated</h2>
-  <p>Bra Size uses the snug underbust and standing bust measurements as the two inputs for the main calculation. Tight underbust and leaning bust are optional references and do not change the result.</p>
+  <p>The result is based on two measurements: snug underbust and standing bust. The other two fields are optional and are included for reference; they do not affect the calculated size.</p>
   <ol>
-    <li><strong>Band:</strong> snug underbust is converted to inches, rounded to the nearest whole inch, then moved to the next even number when needed.</li>
-    <li><strong>Cup index:</strong> standing bust minus snug underbust is rounded to the nearest whole inch.</li>
-    <li><strong>Label:</strong> the cup index is looked up in the selected US, UK, EU, or AU cup sequence.</li>
-    <li><strong>Conversion:</strong> common regional band labels come from the same canonical sizing data used by the calculator.</li>
+    <li><strong>Band:</strong> the snug underbust is converted to inches and rounded to the nearest whole inch. If that number is odd, it moves up to the next even number.</li>
+    <li><strong>Cup:</strong> the snug underbust is subtracted from the standing bust. The difference is rounded to the nearest whole inch.</li>
+    <li><strong>Size label:</strong> that difference selects a cup letter in the sequence for your chosen sizing system.</li>
+    <li><strong>Regional equivalents:</strong> the calculator converts the band and cup using its built-in US, UK, EU, and AU sizing data.</li>
   </ol>
-  <p>This is a reproducible sizing reference, not a universal fit guarantee. Manufacturer charts, garment construction, cup shape, fabric stretch, body shape, and fit preferences can change the size that works in a particular bra. <a href="/bra-sizing-methodology">See the full sizing methodology</a>.</p>
+  <p>These rules explain how this calculator produces its result. Other calculators and brands may use different methods, so check the chart for the bra you plan to buy. <a href="/bra-sizing-methodology">Read how the sizing method works</a>.</p>
 </section>
 
 <section class="calculator-reference" aria-labelledby="calculator-example-heading">
   <h2 id="calculator-example-heading">Worked example: 32-inch underbust and 36-inch bust</h2>
-  <p>This example follows the calculator's current rules. It demonstrates the site's calculation, not a guarantee that every 32D bra will fit.</p>
+  <p>For example, if your snug underbust is 32 inches and your standing bust is 36 inches, the calculator applies the same steps shown below.</p>
   <table class="guide-content">
     <thead><tr><th>Step</th><th>Calculation</th><th>Result</th></tr></thead>
     <tbody>
-      <tr><td>1. Underbust</td><td>32 inches, rounded to the nearest whole inch</td><td>32</td></tr>
-      <tr><td>2. Band rule</td><td>32 is already even, so no upward adjustment is needed</td><td>32</td></tr>
-      <tr><td>3. Bust difference</td><td>36 − 32 = 4 inches</td><td>Cup index 4</td></tr>
-      <tr><td>4. US cup label</td><td>Index 4 in the site's US sequence (AA, A, B, C, D…)</td><td>32D US</td></tr>
-      <tr><td>5. Stored regional labels</td><td>Current site data maps band 32 to EU 70 and AU 10; the cup index is looked up in each sequence</td><td>32D UK, 70D EU, 10D AU</td></tr>
+      <tr><td>1. Round the band</td><td>32 inches rounds to 32; it is already an even number</td><td>Band 32</td></tr>
+      <tr><td>2. Find the difference</td><td>36 − 32 = 4 inches</td><td>4-inch difference</td></tr>
+      <tr><td>3. Select the cup</td><td>A difference of 4 maps to D in this calculator's US sequence</td><td>32D US</td></tr>
+      <tr><td>4. View equivalents</td><td>The calculator applies its regional band and cup sequences</td><td>32D UK, 70D EU, 10D AU</td></tr>
     </tbody>
   </table>
-  <p><strong>Important:</strong> these regional labels reflect BraSizePRO's stored conversion data, checked against the site's implementation on 19 October 2026. They are not a universal standard for every manufacturer or product.</p>
+  <p><strong>Keep in mind:</strong> these are the equivalents shown by this calculator. A brand may label or fit the same measurements differently, so use its own chart when choosing a specific style.</p>
 </section>
 
 <section class="calculator-reference" aria-labelledby="calculator-limits-heading">
   <h2 id="calculator-limits-heading">What this calculator can and cannot tell you</h2>
   <ul>
-    <li>It can produce a repeatable label from the two required measurements and the selected cup sequence.</li>
-    <li>It does not model a particular bra's cup shape, wire width, stretch, cut, or construction.</li>
-    <li>Tight underbust and leaning bust are optional and do not change the current result.</li>
-    <li>If the measurements are outside the supported range, or bust is not greater than underbust, the tool asks you to check the inputs.</li>
-    <li>If you have persistent pain, a new lump, or questions related to pregnancy or surgery, consult a qualified clinician. This calculator is not a medical tool.</li>
+    <li><strong>Useful for:</strong> getting a consistent starting label from your snug underbust and standing bust measurements.</li>
+    <li><strong>Not a fit test:</strong> the calculation cannot assess cup shape, wire width, strap placement, fabric stretch, or how a particular bra sits on your body.</li>
+    <li><strong>Optional fields:</strong> tight underbust and leaning bust are there for your reference; changing them will not change the result.</li>
+    <li><strong>Check your measurements:</strong> the calculator will flag values outside its supported range or a bust measurement that is not larger than the underbust.</li>
   </ul>
-  <p>Some sizing methods add inches to underbust measurements; others use different rounding rules. BraSizePRO uses the formula documented here and on the <a href="/bra-sizing-methodology">sizing methodology page</a>. We do not label every alternative method outdated without a source that supports that exact claim.</p>
+  <p>Different sizing methods use different band and cup rules. This calculator follows the approach described in our <a href="/bra-sizing-methodology">sizing methodology</a>; it does not claim that every other method is wrong. If a bra causes ongoing discomfort or you have a health concern, seek advice from an appropriately qualified professional.</p>
 </section>
 
 <nav class="tool-next-steps" aria-label="Related bra sizing resources">
