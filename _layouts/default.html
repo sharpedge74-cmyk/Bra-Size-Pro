@@ -9,7 +9,19 @@
 <body class="site-body">
   {% include components/header.html %}
 
+  <div class="mobile-ad-slot" id="mobile-ad-slot" aria-label="Advertisement">
+    <span class="ad-label">Advertisement</span>
+    <div id="mobile-ad-container" class="mobile-ad-container"></div>
+  </div>
+
   <div class="site-layout-wrapper">
+    <aside class="desktop-ad-column" aria-label="Advertisement">
+      <div class="desktop-ad-sticky">
+        <span class="ad-label">Advertisement</span>
+        <div id="desktop-ad-container" class="desktop-ad-container"></div>
+      </div>
+    </aside>
+
     <main id="main-content" class="site-main">
       <div class="content-wrapper">
         {% include components/breadcrumbs.html %}
@@ -21,6 +33,7 @@
   {% include components/footer.html %}
 
   <script src="/assets/js/core.js"></script>
+  <script src="/assets/js/ads.js" defer></script>
   {% if page.tool_js %}
   <script src="/assets/js/tools/{{ page.tool_js }}"></script>
   {% endif %}
