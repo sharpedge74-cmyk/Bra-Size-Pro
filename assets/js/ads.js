@@ -6,15 +6,15 @@
     var container = document.getElementById('desktop-ad-container');
     if (!container || container.dataset.loaded === 'true') return;
 
+    var target = document.createElement('div');
+    target.id = 'container-1a3101eb2197c7aa27f24970c86a94b8';
+    container.appendChild(target);
+
     var script = document.createElement('script');
     script.async = true;
     script.setAttribute('data-cfasync', 'false');
     script.src = 'https://pl31622392.profitableratecpmnetwork.com/1a3101eb2197c7aa27f24970c86a94b8/invoke.js';
     container.appendChild(script);
-
-    var target = document.createElement('div');
-    target.id = 'container-1a3101eb2197c7aa27f24970c86a94b8';
-    container.appendChild(target);
     container.dataset.loaded = 'true';
   }
 
