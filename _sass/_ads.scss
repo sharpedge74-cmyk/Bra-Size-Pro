@@ -1,0 +1,109 @@
+/* Ad placements are kept in document flow or in a reserved desktop grid column.
+   They never sit over calculator controls or article text. */
+
+.site-layout-wrapper {
+  width: 100%;
+  min-width: 0;
+}
+
+.desktop-ad-column,
+.mobile-ad-slot {
+  display: none;
+}
+
+.ad-label {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: var(--color-text-subtle);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.desktop-ad-container {
+  width: 160px;
+  min-height: 600px;
+  overflow: hidden;
+}
+
+.desktop-ad-container iframe {
+  display: block;
+  max-width: 100%;
+}
+
+.mobile-ad-container {
+  width: min(320px, 100%);
+  min-height: 50px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.mobile-ad-container iframe {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  border: 0;
+}
+
+@media (min-width: 1500px) {
+  .site-layout-wrapper {
+    display: grid;
+    grid-template-columns: 160px minmax(0, 1240px);
+    column-gap: 24px;
+    justify-content: center;
+    align-items: start;
+    max-width: 1480px;
+    margin: 0 auto;
+  }
+
+  .desktop-ad-column {
+    display: block;
+    width: 160px;
+    min-width: 0;
+    padding-top: 2rem;
+  }
+
+  .desktop-ad-sticky {
+    position: sticky;
+    top: 5.5rem;
+    width: 160px;
+  }
+
+  .site-main {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .content-wrapper {
+    max-width: 1240px;
+  }
+}
+
+@media (max-width: 767px) {
+  .mobile-ad-slot {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 76px;
+    padding: 0.45rem 0.75rem 0.55rem;
+    border-bottom: 1px solid var(--color-border-subtle);
+    background: var(--color-bg-canvas);
+    text-align: center;
+  }
+
+  .mobile-ad-slot .ad-label {
+    margin-bottom: 0.2rem;
+  }
+
+  .mobile-ad-container {
+    min-height: 50px;
+  }
+}
+
+@media (max-width: 339px) {
+  .mobile-ad-slot {
+    display: none;
+  }
+}
